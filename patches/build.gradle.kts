@@ -195,10 +195,10 @@ patches {
     about {
         name = "2nd Hand Keyboard Patches"
         description = "Morphe patches for Gboard."
-        source = "https://github.com/KyotoByte/2nd-Hand-Keyboard-Patches"
-        author = "Jason Wu"
-        contact = "https://github.com/KyotoByte/2nd-Hand-Keyboard-Patches/issues"
-        website = "https://github.com/KyotoByte/2nd-Hand-Keyboard-Patches"
+        source = "https://github.com/Capirotro/2nd-Hand-Keyboard-Patches"
+        author = "KyotoByte"
+        contact = "https://github.com/Capirotro/2nd-Hand-Keyboard-Patches/issues"
+        website = "https://github.com/Capirotro/2nd-Hand-Keyboard-Patches"
         license = "GPLv3"
     }
 }

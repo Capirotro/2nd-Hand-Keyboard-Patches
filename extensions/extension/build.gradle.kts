@@ -161,7 +161,7 @@ android {
         buildConfigField(
             "String",
             "PATCH_REPOSITORY_URL",
-            "\"https://github.com/KyotoByte/2nd-Hand-Keyboard-Patches\""
+            "\"https://github.com/Capirotro/2nd-Hand-Keyboard-Patches\""
         )
         buildConfigField("String", "PATCH_VERSION", "\"${project.version}\"")
     }

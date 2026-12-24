@@ -9,7 +9,7 @@ import org.junit.Test;
 /** The patched app only serves and targets its own package, whatever that package is named. */
 public final class GboardOwnPackageTargetTest {
     private static final String OFFICIAL = "com.google.android.inputmethod.latin";
-    private static final String RENAMED = "dev.jason.com.google.android.inputmethod.latin";
+    private static final String RENAMED = "com.kyotobyte.jiboard";
     private static final String CUSTOM = "com.example.keyboard";
 
     @Test

@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KyotoByte/2nd-Hand-Keyboard-Patches"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-KyotoByte%2F2nd--Hand--Keyboard--Patches-181717?style=for-the-badge&logo=github"></a>
-  <a href="https://morphe.software/add-source?github=KyotoByte/2nd-Hand-Keyboard-Patches"><img alt="Add to Morphe" src="https://img.shields.io/badge/Morphe-Add%20Source-00A8FF?style=for-the-badge"></a>
+  <a href="https://github.com/Capirotro/2nd-Hand-Keyboard-Patches"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-Capirotro%2F2nd--Hand--Keyboard--Patches-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://morphe.software/add-source?github=Capirotro/2nd-Hand-Keyboard-Patches&amp;name=2nd%20Hand%20Keyboard%20Patches"><img alt="Add to Morphe" src="https://img.shields.io/badge/Morphe-Add%20Source-00A8FF?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -303,7 +303,7 @@ Shows a dismiss button in the proactive suggestions bar.
 <details>
   <summary><code>Package Rename</code></summary>
 
-  Rename the package to a configurable name (default <code>dev.jason.com.google.android.inputmethod.latin</code>) and allow a custom app name so it can be installed alongside the official Gboard.
+  Rename the package to a configurable name (default <code>com.kyotobyte.jiboard</code>) and allow a custom app name so it can be installed alongside the official Gboard.
 </details>
 
 ### Taiwan-focused Features
@@ -332,8 +332,8 @@ Features tailored to Traditional Chinese and Zhuyin input workflows.
 
 Add this repository as a Morphe source:
 
-- [Open in Morphe](https://morphe.software/add-source?github=KyotoByte/2nd-Hand-Keyboard-Patches)
-- Or manually add `https://github.com/KyotoByte/2nd-Hand-Keyboard-Patches`
+- [Open in Morphe](https://morphe.software/add-source?github=Capirotro/2nd-Hand-Keyboard-Patches&name=2nd%20Hand%20Keyboard%20Patches)
+- Or manually add `https://github.com/Capirotro/2nd-Hand-Keyboard-Patches`
 
 ## Build
 

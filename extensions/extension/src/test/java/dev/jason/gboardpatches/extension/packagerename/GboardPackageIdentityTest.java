@@ -13,7 +13,7 @@ import org.robolectric.RuntimeEnvironment;
 
 @RunWith(RobolectricTestRunner.class)
 public final class GboardPackageIdentityTest {
-    private static final String RENAMED = "dev.jason.com.google.android.inputmethod.latin";
+    private static final String RENAMED = "com.kyotobyte.jiboard";
     private static final String CUSTOM = "com.example.keyboard";
 
     @After

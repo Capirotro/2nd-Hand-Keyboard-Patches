@@ -53,7 +53,7 @@ class GboardPackageRenamePatchContractTest {
         )
         assertEquals("com.google.android.inputmethod.latin", GBOARD_PACKAGE_NAME)
         assertEquals(
-            "dev.jason.com.google.android.inputmethod.latin",
+            "com.kyotobyte.jiboard",
             GBOARD_DEFAULT_PATCHED_PACKAGE_NAME,
         )
 
@@ -148,8 +148,8 @@ class GboardPackageRenamePatchContractTest {
     private companion object {
         const val TARGET_VERSION = "18.8.3.1022711984-release-arm64-v8a"
         const val PACKAGE_RENAME_DESCRIPTION =
-            "將套件名稱改成可自訂的值(預設 dev.jason.com...latin)，並可自訂 App 名稱，以便共存安裝\n" +
-                "Rename the package to a configurable name (default dev.jason.com...latin) and " +
+            "將套件名稱改成可自訂的值(預設 com.kyotobyte.jiboard)，並可自訂 App 名稱，以便共存安裝\n" +
+                "Rename the package to a configurable name (default com.kyotobyte.jiboard) and " +
                 "allow a custom app name so it can be installed alongside the official Gboard."
         const val PACKAGE_NAME_OPTION_KEY = "package_name"
         const val PACKAGE_NAME_OPTION_TITLE = "套件名稱 / Package name"

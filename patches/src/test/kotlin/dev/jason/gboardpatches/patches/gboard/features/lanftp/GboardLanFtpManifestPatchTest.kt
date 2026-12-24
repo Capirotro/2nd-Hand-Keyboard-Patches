@@ -231,7 +231,7 @@ class GboardLanFtpManifestPatchTest {
 
     private companion object {
         const val SOURCE_PACKAGE = "com.google.android.inputmethod.latin"
-        const val FINAL_PACKAGE = "dev.jason.com.google.android.inputmethod.latin"
+        const val FINAL_PACKAGE = "com.kyotobyte.jiboard"
         const val MANIFEST_FIXTURE =
             "/gboard/target/packagerename/AndroidManifest.xml"
         const val SETTINGS_FIXTURE = "/gboard/target/packagerename/settings.xml"

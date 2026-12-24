@@ -852,8 +852,8 @@ val gboardZhuyinBottomRowWeightPatch = gboardPublicResourcePatch(
 val gboardPackageRenamePatch = gboardPublicResourcePatch(
     featureId = "package_rename",
     name = "Package Rename",
-    description = "將套件名稱改成可自訂的值(預設 dev.jason.com...latin)，並可自訂 App 名稱，以便共存安裝\n" +
-        "Rename the package to a configurable name (default dev.jason.com...latin) and allow a " +
+    description = "將套件名稱改成可自訂的值(預設 com.kyotobyte.jiboard)，並可自訂 App 名稱，以便共存安裝\n" +
+        "Rename the package to a configurable name (default com.kyotobyte.jiboard) and allow a " +
         "custom app name so it can be installed alongside the official Gboard.",
     default = true
 ) {

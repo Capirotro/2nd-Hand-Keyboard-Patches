@@ -180,6 +180,7 @@ class GboardDeveloperOptionsPatchContractSourceTest {
             "com.google.android.inputmethod.latin",
             "com.google.android.inputmethod.latin.jason.dev",
             "dev.jason.com.google.android.inputmethod.latin",
+            "com.kyotobyte.jiboard",
         )
     }
 }
