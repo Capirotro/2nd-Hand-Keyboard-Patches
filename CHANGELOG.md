@@ -3,6 +3,8 @@
 ### New Features
 
 * **Branding:** rebranded the patch bundle as **2nd Hand Keyboard Patches**, the keyboard as **JiBoard**, and the author as **KyotoByte** (including the default package-rename app name and presets).
+* **Package Rename:** changed the default renamed package to `com.kyotobyte.jiboard` and updated docs, inventory, and tests.
+* **Morphe Source:** pointed the source and release metadata at `Capirotro/2nd-Hand-Keyboard-Patches` and named the source in Morphe add-source links.
 * **Custom Theme:** added an offline **JiBoard Built-in Themes** pack bundled in the APK with **Liquid Glass**, **RGB Neon**, and **Transparent** themes plus bundled preview images and SHA-256 verification.
 * **Snippets & Scripts:** added five **SwiftKey-style Text Formatter** JavaScript examples (Bold, Italic, Underline, Strikethrough, Case Switcher) to the examples guide.
 * **Keypress Vibration Intensity Control:** added **Keypress sound** and **Keypress animation** toggles alongside the vibration intensity control, wired through the existing flag runtime with stock-preserving fallbacks.

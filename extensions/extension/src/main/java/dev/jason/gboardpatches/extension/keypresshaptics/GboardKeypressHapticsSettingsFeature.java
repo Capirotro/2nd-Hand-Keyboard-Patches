@@ -67,28 +67,38 @@ public final class GboardKeypressHapticsSettingsFeature
                                 : R.string.gboard_patches_keypress_haptics_unsupported);
             List<GboardPatchesSettingsContract.ToggleRow> rows =
                     new ArrayList<GboardPatchesSettingsContract.ToggleRow>();
-            rows.add(new GboardPatchesSettingsContract.ToggleRow(
-                    title, support, setting != null, Boolean.TRUE.equals(setting),
-                    value -> {
-                        if (!GboardPatchesSettings.writeKeypressHapticsEnabled(context, value)) {
-                            GboardPatchesSettingsContract.refresh(host);
-                        }
-                    }).setRestartRequired(GboardKeypressHapticsSettings.PREF_KEY_ENABLED));
-            rows.add(new GboardPatchesSettingsContract.ToggleRow(
-                    soundTitle, soundSummary, sound != null, Boolean.TRUE.equals(sound),
-                    value -> {
-                        if (!GboardPatchesSettings.writeKeypressSoundEnabled(context, value)) {
-                            GboardPatchesSettingsContract.refresh(host);
-                        }
-                    }).setRestartRequired(GboardKeypressHapticsSettings.PREF_KEY_SOUND_ENABLED));
-            rows.add(new GboardPatchesSettingsContract.ToggleRow(
-                    animationTitle, animationSummary, animation != null,
-                    Boolean.TRUE.equals(animation),
-                    value -> {
-                        if (!GboardPatchesSettings.writeKeypressAnimationEnabled(context, value)) {
-                            GboardPatchesSettingsContract.refresh(host);
-                        }
-                    }).setRestartRequired(GboardKeypressHapticsSettings.PREF_KEY_ANIMATION_ENABLED));
+            GboardPatchesSettingsContract.ToggleRow hapticsRow =
+                    new GboardPatchesSettingsContract.ToggleRow(
+                            title, support, setting != null, Boolean.TRUE.equals(setting),
+                            value -> {
+                                if (!GboardPatchesSettings.writeKeypressHapticsEnabled(context, value)) {
+                                    GboardPatchesSettingsContract.refresh(host);
+                                }
+                            });
+            hapticsRow.setRestartRequired(GboardKeypressHapticsSettings.PREF_KEY_ENABLED);
+            rows.add(hapticsRow);
+            GboardPatchesSettingsContract.ToggleRow soundRow =
+                    new GboardPatchesSettingsContract.ToggleRow(
+                            soundTitle, soundSummary, sound != null, Boolean.TRUE.equals(sound),
+                            value -> {
+                                if (!GboardPatchesSettings.writeKeypressSoundEnabled(context, value)) {
+                                    GboardPatchesSettingsContract.refresh(host);
+                                }
+                            });
+            soundRow.setRestartRequired(GboardKeypressHapticsSettings.PREF_KEY_SOUND_ENABLED);
+            rows.add(soundRow);
+            GboardPatchesSettingsContract.ToggleRow animationRow =
+                    new GboardPatchesSettingsContract.ToggleRow(
+                            animationTitle, animationSummary, animation != null,
+                            Boolean.TRUE.equals(animation),
+                            value -> {
+                                if (!GboardPatchesSettings.writeKeypressAnimationEnabled(context, value)) {
+                                    GboardPatchesSettingsContract.refresh(host);
+                                }
+                            });
+            animationRow.setRestartRequired(
+                    GboardKeypressHapticsSettings.PREF_KEY_ANIMATION_ENABLED);
+            rows.add(animationRow);
             return new GboardPatchesSettingsContract.Screen(title, badge, title, summary,
                     Collections.emptyList(),
                     Collections.singletonList(new GboardPatchesSettingsContract.Section(
